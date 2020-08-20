@@ -13,7 +13,7 @@ I am a first-year Ph.D. student at KAUST. My advisor is professor Mohamed Elhose
 Research
 ======
 
-<img width="140" height="130" align="left" src="https://github.com/Samir55/Samir55.github.io/raw/master/images/referit3d_teaser.png"/>
+<img width="140" height="130" align="left" src="https://samir55.github.io/images/referit3d_teaser.png"/>
 
 &nbsp; __ReferIt3D: Neural Listeners for Fine-Grained Object Reference in Real World 3D Scenes__  
 &nbsp;  Panos Achlioptas, __Ahmed Abdelreheem__, Fei Xia, Mohamed Elhoseiny, Leonidas Guibas  
@@ -24,7 +24,7 @@ Research
 
 Presentations
 ===========
-<img width="140" height="130" align="left" src="https://github.com/Samir55/Samir55.github.io/raw/master/images/referit3d_teaser.png"/>
+<img width="140" height="130" align="left" src="https://samir55.github.io/images/referit3d_teaser.png"/>  
 
 &nbsp; __ReferIt3D: Neural Listeners for Fine-Grained Object Reference in Real World 3D Scenes__  
 &nbsp;  Panos Achlioptas, __Ahmed Abdelreheem__, Fei Xia, Mohamed Elhoseiny, Leonidas Guibas  
