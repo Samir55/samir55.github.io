@@ -57,7 +57,7 @@ yandex_site_verification :
 
 # Social Sharing
 twitter:
-  username               : aabdelreheem
+  username               : aabdelreheem95
 facebook:
   username               : ahmedsamirhamed
   app_id                 :
@@ -85,8 +85,8 @@ author:
   bio              : "PhD Student at KAUST"
   location         : "Thuwal, Saudi Arabia"
   employer         :
-  pubmed           : ""
-  googlescholar    : ""
+  pubmed           :
+  googlescholar    : "https://scholar.google.com/citations?user=EcKJGvkAAAAJ&hl=en"
   email            :
   researchgate     :  # example: "https://www.researchgate.net/profile/yourprofile"
   uri              :
@@ -102,14 +102,14 @@ author:
   instagram        :
   impactstory      : #"https://profiles.impactstory.org/u/xxxx-xxxx-xxxx-xxxx"
   lastfm           :
-  linkedin         :
+  linkedin         : "http://linkedin.com/in/asamirhamed"
   orcid            : "http://orcid.org/0000-0003-0800-7576"
   pinterest        :
   soundcloud       :
   stackoverflow    : # http://stackoverflow.com/users/123456/username
   steam            :
   tumblr           :
-  twitter          : "aabdelreheem"
+  twitter          : "aabdelreheem95"
   vine             :
   weibo            :
   xing             :
