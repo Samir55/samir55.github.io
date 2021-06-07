@@ -10,7 +10,7 @@ locale                   : "en-US"
 title                    : "Ahmed Abdelreheem"
 title_separator          : "-"
 name                     : &name "Ahmed S. Abdelreheem"
-description              : &description "MS/PhD CS Student"
+description              : &description "MS CS Student"
 url                      : https://aabdelreheem.me # the base hostname & protocol for your site e.g. "https://mmistakes.github.io"
 baseurl                  : "" # the subpath of your site, e.g. "/blog"
 repository               : "samir55/samir55.github.io"
@@ -82,7 +82,7 @@ analytics:
 author:
   name             : "Ahmed S. Abdelreheem"
   avatar           : "ahmed.jpg"
-  bio              : "MS/PhD Student at KAUST"
+  bio              : "MS Student at KAUST"
   location         : "Thuwal, Saudi Arabia"
   employer         :
   pubmed           :
