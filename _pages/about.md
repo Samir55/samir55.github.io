@@ -8,7 +8,7 @@ redirect_from:
   - /about.html
 ---
 
-I am a first-year MS/Ph.D. student under the supervision of Prof. Mohamed Elhoseiny at the Visual Computing Center (VCC) in King Abdullah University of Science and Technology (KAUST). I received a B.S. degree in Computer Engineering at Cairo University in 2019.
+I am a seoncd-year MS student at the Visual Computing Center (VCC) in King Abdullah University of Science and Technology (KAUST). I received a B.S. degree in Computer Engineering at Cairo University in 2019.
 
 Research
 ======
