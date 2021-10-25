@@ -120,6 +120,21 @@ name {
   -webkit-transition: opacity .2s ease-in-out;
 }
 
+.three {
+  width: 120px;
+  height: 120px;
+  position: relative;
+}
+
+.four {
+  width: 100px;
+  height: 100px;
+  position: absolute;
+  transition: opacity .2s ease-in-out;
+  -moz-transition: opacity .2s ease-in-out;
+  -webkit-transition: opacity .2s ease-in-out;
+}
+
 .fade {
   transition: opacity .2s ease-in-out;
   -moz-transition: opacity .2s ease-in-out;
