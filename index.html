@@ -22,56 +22,68 @@
         max-width: 100% !important;
         padding: 0 15px;
       }
+
       .profile-section td {
         display: block;
         width: 100% !important;
         padding: 10px !important;
       }
+
       .profile-section td:first-child {
         text-align: center;
       }
+
       .profile-section img {
         max-width: 200px !important;
         margin: 0 auto;
         border-radius: 50%;
         border: 3px solid #fff;
-        box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+        box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
       }
+
       .publication-section td {
         display: block;
         width: 100% !important;
         padding: 10px !important;
       }
-      .publication-section img, 
+
+      .publication-section img,
       .publication-section video {
         max-width: 100% !important;
         height: auto !important;
       }
+
       .badge {
         display: inline-block;
         margin-bottom: 5px;
       }
+
       .education-container {
         flex-direction: column !important;
       }
+
       .education-item {
         width: 100% !important;
         margin-bottom: 20px !important;
       }
+
       .experience-container {
         flex-direction: column !important;
       }
+
       .experience-item {
         width: 100% !important;
         margin-bottom: 20px !important;
       }
-      .education-logo, .experience-logo {
+
+      .education-logo,
+      .experience-logo {
         width: 60px;
         height: 60px;
         margin: 0 auto;
       }
     }
-    
+
     @media screen and (min-width: 769px) and (max-width: 1200px) {
       .main-table {
         max-width: 95% !important;
@@ -83,7 +95,7 @@
       flex-wrap: nowrap;
       justify-content: space-between;
       gap: 15px;
-      padding: 10px;
+      padding: 2px 10px;
     }
 
     .education-item {
@@ -94,7 +106,8 @@
       gap: 15px;
     }
 
-    .education-logo, .experience-logo {
+    .education-logo,
+    .experience-logo {
       flex-shrink: 0;
       width: 70px;
       height: 70px;
@@ -105,21 +118,24 @@
       background: white;
       border-radius: 8px;
       padding: 8px;
-      box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+      box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
     }
 
-    .education-logo img, .experience-logo img {
+    .education-logo img,
+    .experience-logo img {
       width: 100%;
       height: 100%;
       object-fit: contain;
     }
 
-    .education-content, .experience-content {
+    .education-content,
+    .experience-content {
       flex-grow: 1;
       min-width: 0;
     }
 
-    .education-content papertitle, .experience-content papertitle {
+    .education-content papertitle,
+    .experience-content papertitle {
       font-size: 0.95em;
       white-space: nowrap;
       overflow: hidden;
@@ -131,7 +147,7 @@
       flex-wrap: nowrap;
       justify-content: space-between;
       gap: 15px;
-      padding: 10px;
+      padding: 2px 10px;
     }
 
     .experience-item {
@@ -155,7 +171,7 @@
     .publication-section img,
     .publication-section video {
       border-radius: 4px;
-      box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+      box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
     }
 
     .publication-section papertitle {
@@ -187,6 +203,7 @@
         width: 100% !important;
         padding: 8px !important;
       }
+
       .publication-section img,
       .publication-section video {
         max-width: 100%;
@@ -219,7 +236,7 @@
     .publication-card {
       background: white;
       border-radius: 8px;
-      box-shadow: 0 1px 3px rgba(0,0,0,0.1);
+      box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
       transition: all 0.2s ease;
       overflow: hidden;
       display: flex;
@@ -231,7 +248,7 @@
 
     .publication-card:hover {
       transform: translateY(-2px);
-      box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
     }
 
     .publication-media {
@@ -391,24 +408,26 @@
       .main-table {
         max-width: 95% !important;
       }
+
       .publication-section {
         width: 100%;
         max-width: 100%;
       }
+
       .publication-card {
         width: 100%;
       }
-      
+
       .publication-media {
         width: 100%;
         height: 200px;
       }
-      
+
       .publication-media img,
       .publication-media video {
         padding: 10px;
       }
-      
+
       .publication-content {
         padding: 16px;
       }
@@ -417,14 +436,26 @@
         flex-direction: column;
         gap: 6px;
       }
-      
+
       .publication-venue {
         align-self: flex-start;
       }
 
-      .education-logo, .experience-logo {
+      .education-logo,
+      .experience-logo {
         width: 65px;
         height: 65px;
+      }
+
+      .education-container,
+      .experience-container {
+        flex-wrap: wrap;
+        padding: 2px 4px;
+      }
+
+      .education-item,
+      .experience-item {
+        min-width: 300px;
       }
     }
 
@@ -433,25 +464,26 @@
         padding: 8px;
         gap: 12px;
       }
-      
+
       .publication-media {
         height: 160px;
       }
-      
+
       .publication-media img,
       .publication-media video {
         padding: 6px;
       }
-      
+
       .publication-title {
         font-size: 1em;
       }
-      
+
       .publication-authors {
         font-size: 0.9em;
       }
 
-      .education-logo, .experience-logo {
+      .education-logo,
+      .experience-logo {
         width: 55px;
         height: 55px;
       }
@@ -460,7 +492,7 @@
     .main-table img[alt="profile photo"] {
       border-radius: 50%;
       border: 3px solid #fff;
-      box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+      box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
     }
 
     .social-links {
@@ -540,15 +572,6 @@
       }
     }
 
-    @media screen and (max-width: 950px) {
-      .education-container, .experience-container {
-        flex-wrap: wrap;
-      }
-      .education-item, .experience-item {
-        min-width: 300px;
-      }
-    }
-
     heading {
       display: block;
       font-size: 1.5em;
@@ -608,13 +631,15 @@
 
 
                   <p style="text-align:center">
-                    <div class="social-links">
-                      <a href="data/AhmedAbdelreheem_CV.pdf" title="CV"><i class="fas fa-file-alt"></i></a>
-                      <a href="https://scholar.google.com/citations?hl=en&user=EcKJGvkAAAAJ" title="Google Scholar"><i class="fas fa-graduation-cap"></i></a>
-                      <a href="https://twitter.com/aabdelreheem95" title="Twitter"><i class="fab fa-twitter"></i></a>
-                      <a href="https://github.com/samir55/" title="Github"><i class="fab fa-github"></i></a>
-                      <a href="https://www.linkedin.com/in/aabdelreheem95/" title="LinkedIn"><i class="fab fa-linkedin"></i></a>
-                    </div>
+                  <div class="social-links">
+                    <a href="data/AhmedAbdelreheem_CV.pdf" title="CV"><i class="fas fa-file-alt"></i></a>
+                    <a href="https://scholar.google.com/citations?hl=en&user=EcKJGvkAAAAJ" title="Google Scholar"><i
+                        class="fas fa-graduation-cap"></i></a>
+                    <a href="https://twitter.com/aabdelreheem95" title="Twitter"><i class="fab fa-twitter"></i></a>
+                    <a href="https://github.com/samir55/" title="Github"><i class="fab fa-github"></i></a>
+                    <a href="https://www.linkedin.com/in/aabdelreheem95/" title="LinkedIn"><i
+                        class="fab fa-linkedin"></i></a>
+                  </div>
                   </p>
                 </td>
 
@@ -671,14 +696,16 @@
             <div class="news-item">
               <div class="news-date">30 Mar 2023</div>
               <div class="news-content">
-                I am co-organizing the <a href="https://languagefor3dscenes.github.io/ICCV2023/">3rd Workshop on Language for 3D Scenes</a> at ICCV 2023.
+                I am co-organizing the <a href="https://languagefor3dscenes.github.io/ICCV2023/">3rd Workshop on
+                  Language for 3D Scenes</a> at ICCV 2023.
               </div>
             </div>
 
             <div class="news-item">
               <div class="news-date">23 Oct 2022</div>
               <div class="news-content">
-                I am co-organizing the <a href="https://languagefor3dscenes.github.io/ECCV2022/">2nd Workshop on Language for 3D Scenes</a> at ECCV 2022.
+                I am co-organizing the <a href="https://languagefor3dscenes.github.io/ECCV2022/">2nd Workshop on
+                  Language for 3D Scenes</a> at ECCV 2022.
               </div>
             </div>
 
@@ -692,7 +719,8 @@
             <div class="news-item">
               <div class="news-date">27 Jun 2022</div>
               <div class="news-content">
-                I joined <a href="https://research.snap.com/">Snap Research</a> as an intern at the <a href="https://research.snap.com/team/category/creative-vision">Creative Vision</a> team.
+                I joined <a href="https://research.snap.com/">Snap Research</a> as an intern at the <a
+                  href="https://research.snap.com/team/category/creative-vision">Creative Vision</a> team.
               </div>
             </div>
 
@@ -826,14 +854,18 @@
               </div>
               <div class="publication-content">
                 <div class="publication-header">
-                  <div class="publication-title">ZeroKey: Point-Level Reasoning and Zero-Shot 3D Keypoint Detection from Large Language Models
+                  <div class="publication-title">ZeroKey: Point-Level Reasoning and Zero-Shot 3D Keypoint Detection from
+                    Large Language Models
                   </div>
                 </div>
-                <div class="publication-authors">Bingchen Gong, Diego Gomez, Abdullah Hamdi, Abdelrahman Eldesokey, <strong>Ahmed Abdelreheem</strong>, Peter Wonka, Maks Ovsjanikov</div>
+                <div class="publication-authors">Bingchen Gong, Diego Gomez, Abdullah Hamdi, Abdelrahman Eldesokey,
+                  <strong>Ahmed Abdelreheem</strong>, Peter Wonka, Maks Ovsjanikov
+                </div>
                 <div class="publication-venue-container">
                   <div class="publication-venue venue-arxiv">arXiv preprint</div>
                   <div class="publication-links">
-                    <a href="https://sites.google.com/view/zerokey" title="Project webpage"><i class="fas fa-link"></i></a>
+                    <a href="https://sites.google.com/view/zerokey" title="Project webpage"><i
+                        class="fas fa-link"></i></a>
                   </div>
                 </div>
               </div>
@@ -845,9 +877,12 @@
               </div>
               <div class="publication-content">
                 <div class="publication-header">
-                  <div class="publication-title">3DCoMPaT++: An improved Large-scale 3D Vision Dataset for Compositional Recognition</div>
+                  <div class="publication-title">3DCoMPaT++: An improved Large-scale 3D Vision Dataset for Compositional
+                    Recognition</div>
                 </div>
-                <div class="publication-authors">Habib Slim, Xiang Li, Yuchen Li, Mahmoud Ahmed, Mohamed Ayman, Ujjwal Upadhyay, <strong>Ahmed Abdelreheem</strong>, Arpit Prajapati, Suhail Pothigara, Peter Wonka, Mohamed Elhoseiny</div>
+                <div class="publication-authors">Habib Slim, Xiang Li, Yuchen Li, Mahmoud Ahmed, Mohamed Ayman, Ujjwal
+                  Upadhyay, <strong>Ahmed Abdelreheem</strong>, Arpit Prajapati, Suhail Pothigara, Peter Wonka, Mohamed
+                  Elhoseiny</div>
                 <div class="publication-venue-container">
                   <div class="publication-venue venue-arxiv">arXiv preprint</div>
                   <div class="publication-links">
@@ -863,9 +898,11 @@
               </div>
               <div class="publication-content">
                 <div class="publication-header">
-                  <div class="publication-title">ScanEnts3D: Exploiting Phrase-to-3D-Object Correspondences for Improved Visio-Linguistic Models in 3D Scenes</div>
+                  <div class="publication-title">ScanEnts3D: Exploiting Phrase-to-3D-Object Correspondences for Improved
+                    Visio-Linguistic Models in 3D Scenes</div>
                 </div>
-                <div class="publication-authors"><strong>Ahmed Abdelreheem</strong>, Kyle Olszewski, Hsin-Ying Lee, Peter Wonka, Panos Achlioptas</div>
+                <div class="publication-authors"><strong>Ahmed Abdelreheem</strong>, Kyle Olszewski, Hsin-Ying Lee,
+                  Peter Wonka, Panos Achlioptas</div>
                 <div class="publication-venue-container">
                   <div class="publication-venue venue-wacv">WACV 2024</div>
                   <div class="publication-links">
@@ -885,11 +922,13 @@
                 <div class="publication-header">
                   <div class="publication-title">Zero-Shot 3D Shape Correspondence</div>
                 </div>
-                <div class="publication-authors"><strong>Ahmed Abdelreheem</strong>, Abdelrahman Eldesokey, Maks Ovsjanikov, Peter Wonka</div>
+                <div class="publication-authors"><strong>Ahmed Abdelreheem</strong>, Abdelrahman Eldesokey, Maks
+                  Ovsjanikov, Peter Wonka</div>
                 <div class="publication-venue-container">
                   <div class="publication-venue venue-siggraph">SIGGRAPH Asia 2023</div>
                   <div class="publication-links">
-                    <a href="https://samir55.github.io/3dshapematch/" title="Project webpage"><i class="fas fa-link"></i></a>
+                    <a href="https://samir55.github.io/3dshapematch/" title="Project webpage"><i
+                        class="fas fa-link"></i></a>
                   </div>
                 </div>
               </div>
@@ -905,7 +944,8 @@
                 <div class="publication-header">
                   <div class="publication-title">SATR: Zero-Shot Semantic Segmentation of 3D Shapes</div>
                 </div>
-                <div class="publication-authors"><strong>Ahmed Abdelreheem</strong>, Ivan Skorokhodov, Maks Ovsjanikov, Peter Wonka</div>
+                <div class="publication-authors"><strong>Ahmed Abdelreheem</strong>, Ivan Skorokhodov, Maks Ovsjanikov,
+                  Peter Wonka</div>
                 <div class="publication-venue-container">
                   <div class="publication-venue venue-iccv">ICCV 2023</div>
                   <div class="publication-links">
@@ -923,7 +963,9 @@
                 <div class="publication-header">
                   <div class="publication-title">3DCoMPaT: Composition of Materials on Parts of 3D Things</div>
                 </div>
-                <div class="publication-authors">Yuchen Li<sup>*</sup>, Ujjwal Upadhyay<sup>*</sup>, Habib Slim<sup>*</sup>, <strong>Ahmed Abdelreheem</strong>, Arpit Prajapati, Suhail Pothigara, Peter Wonka, Mohamed Elhoseiny</div>
+                <div class="publication-authors">Yuchen Li<sup>*</sup>, Ujjwal Upadhyay<sup>*</sup>, Habib
+                  Slim<sup>*</sup>, <strong>Ahmed Abdelreheem</strong>, Arpit Prajapati, Suhail Pothigara, Peter Wonka,
+                  Mohamed Elhoseiny</div>
                 <div class="publication-venue-container">
                   <div class="publication-venue venue-eccv">ECCV 2022</div>
                   <div class="publication-links">
@@ -939,13 +981,15 @@
               </div>
               <div class="publication-content">
                 <div class="publication-header">
-                  <div class="publication-title">3DRefTransformer: Fine-Grained Object Identification in Real-World Scenes Using Natural Language</div>
+                  <div class="publication-title">3DRefTransformer: Fine-Grained Object Identification in Real-World
+                    Scenes Using Natural Language</div>
                 </div>
-                <div class="publication-authors"><strong>Ahmed Abdelreheem</strong>, Ujjwal Upadhyay, Ivan Skorokhodov, Rawan Al Yahya, Jun Chen, Mohamed Elhoseiny</div>
+                <div class="publication-authors"><strong>Ahmed Abdelreheem</strong>, Ujjwal Upadhyay, Ivan Skorokhodov,
+                  Rawan Al Yahya, Jun Chen, Mohamed Elhoseiny</div>
                 <div class="publication-venue-container">
                   <div class="publication-venue venue-wacv">WACV 2022</div>
                   <div class="publication-links">
-                   
+
                   </div>
                 </div>
               </div>
@@ -957,9 +1001,11 @@
               </div>
               <div class="publication-content">
                 <div class="publication-header">
-                  <div class="publication-title">ReferIt3D: Neural Listeners for Fine-Grained Object Reference in Real-World 3D Scenes</div>
+                  <div class="publication-title">ReferIt3D: Neural Listeners for Fine-Grained Object Reference in
+                    Real-World 3D Scenes</div>
                 </div>
-                <div class="publication-authors">Panos Achlioptas, <strong>Ahmed Abdelreheem</strong>, Fei Xia, Mohamed Elhoseiny, Leonidas Guibas</div>
+                <div class="publication-authors">Panos Achlioptas, <strong>Ahmed Abdelreheem</strong>, Fei Xia, Mohamed
+                  Elhoseiny, Leonidas Guibas</div>
                 <div class="publication-venue-container">
                   <div class="publication-venue venue-eccv">ECCV 2020</div>
                   <div class="publication-links">
