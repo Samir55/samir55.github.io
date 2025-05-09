@@ -541,6 +541,26 @@
       align-items: center;
     }
 
+    .news-item.hidden-news {
+      display: none;
+    }
+
+    .expand-news-btn {
+      display: block;
+      margin: 10px 0 0 0;
+      background: none;
+      border: none;
+      color: #2196f3;
+      font-size: 1em;
+      cursor: pointer;
+      text-align: left;
+      padding: 4px 0;
+      transition: color 0.2s;
+    }
+    .expand-news-btn:hover {
+      color: #1565c0;
+    }
+
     .news-date {
       min-width: 75px;
       color: #666;
@@ -675,73 +695,87 @@
             </tbody>
           </table>
 
-          <div class="news-section">
+          <div class="news-section" id="news-section">
             <div class="news-item">
               <div class="news-date">25 Jun 2024</div>
               <div class="news-content">
                 I joined <a href="https://nianticlabs.com/?hl=en">Niantic Inc.</a> as a research intern in London.
               </div>
             </div>
-
             <div class="news-item">
               <div class="news-date">24 Oct 2023</div>
               <div class="news-content">
                 Our <a href="https://arxiv.org/abs/2212.06250">paper</a> is accepted at WACV 2024.
               </div>
             </div>
-
             <div class="news-item">
               <div class="news-date">20 Sep 2023</div>
               <div class="news-content">
                 Our <a href="https://arxiv.org/abs/2306.03253">paper</a> is accepted at SIGGRAPH Asia 2023.
               </div>
             </div>
-
-            <div class="news-item">
+            <div class="news-item hidden-news">
               <div class="news-date">14 Jul 2023</div>
               <div class="news-content">
                 Our <a href="https://samir55.github.io/SATR/">paper</a> is accepted at ICCV 2023.
               </div>
             </div>
-
-            <div class="news-item">
+            <div class="news-item hidden-news">
               <div class="news-date">30 Mar 2023</div>
               <div class="news-content">
-                I am co-organizing the <a href="https://languagefor3dscenes.github.io/ICCV2023/">3rd Workshop on
-                  Language for 3D Scenes</a> at ICCV 2023.
+                I am co-organizing the <a href="https://languagefor3dscenes.github.io/ICCV2023/">3rd Workshop on Language for 3D Scenes</a> at ICCV 2023.
               </div>
             </div>
-
-            <div class="news-item">
+            <div class="news-item hidden-news">
               <div class="news-date">23 Oct 2022</div>
               <div class="news-content">
-                I am co-organizing the <a href="https://languagefor3dscenes.github.io/ECCV2022/">2nd Workshop on
-                  Language for 3D Scenes</a> at ECCV 2022.
+                I am co-organizing the <a href="https://languagefor3dscenes.github.io/ECCV2022/">2nd Workshop on Language for 3D Scenes</a> at ECCV 2022.
               </div>
             </div>
-
-            <div class="news-item">
+            <div class="news-item hidden-news">
               <div class="news-date">19 Jul 2022</div>
               <div class="news-content">
                 Our <a href="https://3dcompat-dataset.org/">paper</a> is accepted at ECCV 2022.
               </div>
             </div>
-
-            <div class="news-item">
+            <div class="news-item hidden-news">
               <div class="news-date">27 Jun 2022</div>
               <div class="news-content">
-                I joined <a href="https://research.snap.com/">Snap Research</a> as an intern at the <a
-                  href="https://research.snap.com/team/category/creative-vision">Creative Vision</a> team.
+                I joined <a href="https://research.snap.com/">Snap Research</a> as an intern at the <a href="https://research.snap.com/team/category/creative-vision">Creative Vision</a> team.
               </div>
             </div>
-
-            <div class="news-item">
+            <div class="news-item hidden-news">
               <div class="news-date">30 May 2022</div>
               <div class="news-content">
                 I successfully defended my <a href="https://repository.kaust.edu.sa/handle/10754/681019/">MS thesis</a>.
               </div>
             </div>
+            <button class="expand-news-btn" id="expand-news-btn" style="padding-bottom: 0px; padding-top: 0px;" onclick="toggleNews()">expand more</button>
           </div>
+
+          <script>
+            function toggleNews() {
+              const hiddenNews = document.querySelectorAll('.news-item.hidden-news');
+              const btn = document.getElementById('expand-news-btn');
+              if (btn.getAttribute('data-expanded') === 'true') {
+                hiddenNews.forEach(item => item.style.display = 'none');
+                btn.textContent = 'Expand more';
+                btn.setAttribute('data-expanded', 'false');
+              } else {
+                hiddenNews.forEach(item => item.style.display = 'flex');
+                btn.textContent = 'Show less';
+                btn.setAttribute('data-expanded', 'true');
+              }
+            }
+            // Ensure only top 3 are visible on load
+            document.addEventListener('DOMContentLoaded', function() {
+              const hiddenNews = document.querySelectorAll('.news-item.hidden-news');
+              hiddenNews.forEach(item => item.style.display = 'none');
+              const btn = document.getElementById('expand-news-btn');
+              btn.textContent = 'Expand more';
+              btn.setAttribute('data-expanded', 'false');
+            });
+          </script>
 
           <table
             style="width:100%;border:0px;border-spacing:0px;border-collapse:separate;margin-right:auto;margin-left:auto;">
