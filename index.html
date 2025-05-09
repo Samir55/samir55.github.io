@@ -547,6 +547,35 @@
         min-width: 300px;
       }
     }
+
+    heading {
+      display: block;
+      font-size: 1.5em;
+      font-weight: 600;
+      color: #1a1a1a;
+      margin: 20px 0 15px 0;
+      padding-bottom: 8px;
+      border-bottom: 2px solid #e0e0e0;
+      position: relative;
+    }
+
+    heading::after {
+      content: '';
+      position: absolute;
+      bottom: -2px;
+      left: 0;
+      width: 60px;
+      height: 2px;
+      background-color: #2196f3;
+    }
+
+    @media screen and (max-width: 768px) {
+      heading {
+        font-size: 1.3em;
+        margin: 15px 0 12px 0;
+        padding-bottom: 6px;
+      }
+    }
   </style>
 </head>
 
