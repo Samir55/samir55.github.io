@@ -80,15 +80,15 @@
 
     .education-container {
       display: flex;
-      flex-wrap: wrap;
+      flex-wrap: nowrap;
       justify-content: space-between;
-      gap: 20px;
-      padding: 20px;
+      gap: 15px;
+      padding: 10px;
     }
 
     .education-item {
       flex: 1;
-      min-width: 300px;
+      min-width: 0;
       display: flex;
       align-items: center;
       gap: 15px;
@@ -96,8 +96,8 @@
 
     .education-logo, .experience-logo {
       flex-shrink: 0;
-      width: 80px;
-      height: 80px;
+      width: 70px;
+      height: 70px;
       text-align: center;
       display: flex;
       align-items: center;
@@ -114,28 +114,32 @@
       object-fit: contain;
     }
 
-    .education-content {
+    .education-content, .experience-content {
       flex-grow: 1;
+      min-width: 0;
+    }
+
+    .education-content papertitle, .experience-content papertitle {
+      font-size: 0.95em;
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
     }
 
     .experience-container {
       display: flex;
-      flex-wrap: wrap;
+      flex-wrap: nowrap;
       justify-content: space-between;
-      gap: 20px;
-      padding: 20px;
+      gap: 15px;
+      padding: 10px;
     }
 
     .experience-item {
       flex: 1;
-      min-width: 300px;
+      min-width: 0;
       display: flex;
       align-items: center;
       gap: 15px;
-    }
-
-    .experience-content {
-      flex-grow: 1;
     }
 
     .publication-section td {
@@ -192,12 +196,13 @@
 
     .main-table {
       width: 100%;
-      max-width: 1000px !important;
+      max-width: 950px !important;
       border: 0px;
       border-spacing: 0px;
       border-collapse: separate;
       margin-right: auto;
       margin-left: auto;
+      padding: 0;
     }
 
     .publication-section {
@@ -205,8 +210,8 @@
       flex-direction: column;
       gap: 12px;
       padding: 10px;
-      width: 780px;
-      max-width: 780px;
+      width: 850px;
+      max-width: 850px;
       margin: 0 auto;
     }
 
@@ -381,10 +386,13 @@
       }
     }
 
-    @media screen and (max-width: 900px) {
+    @media screen and (max-width: 950px) {
+      .main-table {
+        max-width: 95% !important;
+      }
       .publication-section {
-        width: 95%;
-        max-width: 95%;
+        width: 100%;
+        max-width: 100%;
       }
       .publication-card {
         width: 100%;
@@ -412,6 +420,11 @@
       .publication-venue {
         align-self: flex-start;
       }
+
+      .education-logo, .experience-logo {
+        width: 65px;
+        height: 65px;
+      }
     }
 
     @media screen and (max-width: 600px) {
@@ -435,6 +448,11 @@
       
       .publication-authors {
         font-size: 0.9em;
+      }
+
+      .education-logo, .experience-logo {
+        width: 55px;
+        height: 55px;
       }
     }
 
@@ -518,6 +536,15 @@
         min-width: 70px;
         padding: 1px 4px;
         font-size: 0.8em;
+      }
+    }
+
+    @media screen and (max-width: 950px) {
+      .education-container, .experience-container {
+        flex-wrap: wrap;
+      }
+      .education-item, .experience-item {
+        min-width: 300px;
       }
     }
   </style>
