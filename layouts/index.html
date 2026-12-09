@@ -13,7 +13,7 @@
 </section>
 
 <nav class="op-nav">
-  <a href="#news">News</a><a href="#experience">Experience</a><a href="#education">Education</a><a href="#publications">Publications</a><a href="#patents">Patents</a><a href="#service">Service</a>
+  <a href="#news">News</a><a href="#experience">Work Experience</a><a href="#education">Education</a><a href="#publications">Publications</a><a href="#patents">Patents</a><a href="#service">Service</a>
 </nav>
 
 <section class="op-bio"><p>{{ $d.bio | safeHTML }}</p></section>
@@ -38,7 +38,7 @@
 </section>
 
 <section id="experience" class="op-section">
-  <h2>Experience</h2>
+  <h2>Work Experience</h2>
   {{- range $d.experience }}
   <div class="op-row">
     {{- with .logo }}<img class="op-logo" src="{{ . | relURL }}" alt="" loading="lazy">{{ end }}
