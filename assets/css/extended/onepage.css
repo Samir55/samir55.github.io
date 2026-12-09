@@ -48,7 +48,11 @@
 
 @media (max-width: 600px) {
   .op-hero { flex-direction: column; align-items: flex-start; gap: 12px; }
-  .op-row { flex-direction: column; gap: 2px; }
+  .op-row { display: grid; grid-template-columns: 48px 1fr; column-gap: 14px; row-gap: 0; align-items: center; }
+  .op-logo { width: 48px; height: 48px; grid-row: span 2; border-radius: 10px; }
+  .op-row-main { grid-column: 2; }
+  .op-dates { grid-column: 2; font-size: 0.85rem; }
+  .op-nav { gap: 4px 14px; }
   .op-pub { flex-direction: column; gap: 10px; }
   .op-thumb, .op-thumb img, .op-thumb video { width: 100%; height: auto; max-height: 220px; }
   .op-news li { flex-direction: column; gap: 0; }
@@ -73,3 +77,33 @@
 .op-section a.op-link:hover { border-color: var(--secondary); box-shadow: none; transform: translateY(-1px); }
 .op-link svg { flex: none; }
 @media (prefers-reduced-motion: reduce) { .op-section a.op-link { transition: none; } .op-section a.op-link:hover { transform: none; } }
+
+/* BibTeX */
+button.op-link { cursor: pointer; font: inherit; font-size: 0.8rem; font-weight: 500; line-height: inherit; }
+.op-section button.op-link { display: inline-flex; align-items: center; gap: 4px; padding: 2px 9px;
+  border: 1px solid var(--border); border-radius: 999px; color: var(--primary); background: var(--entry); }
+.op-section button.op-link:hover { border-color: var(--secondary); }
+.op-bib { position: relative; margin-top: 8px; }
+.op-bib pre { margin: 0; padding: 10px 12px; font-size: 0.75rem; line-height: 1.5; white-space: pre-wrap; word-break: break-word;
+  background: var(--code-bg); color: var(--primary); border: 1px solid var(--border); border-radius: 8px; }
+.op-copy { position: absolute; top: 6px; right: 6px; font-size: 0.75rem; padding: 2px 8px; cursor: pointer;
+  border: 1px solid var(--border); border-radius: 6px; background: var(--entry); color: var(--primary); }
+
+/* Patent card: amber accent, otherwise the same card as a publication */
+.venue-patent { --v: #b45309; display: inline-flex; align-items: center; gap: 4px; }
+.op-patent-no { font-size: 0.82rem; color: var(--secondary); font-variant-numeric: tabular-nums; }
+.op-patent .op-thumb img { box-shadow: 0 0 0 1px color-mix(in srgb, #b45309 30%, transparent), 0 4px 14px rgba(0,0,0,0.06); }
+
+/* Footer date */
+.op-updated { text-align: center; font-size: 0.8rem; color: var(--secondary); padding-bottom: 18px; }
+
+/* Dark mode: lighter hues so badges stay readable on the dark background */
+.dark .venue-iccv { --v: #93b4ff; }
+.dark .venue-eccv { --v: #6ee7b7; }
+.dark .venue-wacv { --v: #d8b4fe; }
+.dark .venue-siggraph { --v: #fdba74; }
+.dark .venue-tpami, .dark .venue-arxiv { --v: #cbd5e1; }
+.dark .venue-patent { --v: #fcd34d; }
+.dark .op-oral { color: #ff8a80; }
+.dark .op-logo { border-color: transparent; }
+.dark .op-thumb img, .dark .op-thumb video { box-shadow: 0 0 0 1px var(--border); }

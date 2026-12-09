@@ -1,0 +1,15 @@
+{{- /* Same as the theme's social icons, except the email address is assembled in the browser so it is not in the HTML */ -}}
+<div class="social-icons" {{ with .align}}align="{{.}}" {{- end }}>
+    {{- range site.Params.socialIcons }}
+    {{- if and .user .domain }}
+    <a href="#email" class="js-mail" data-u="{{ .user }}" data-d="{{ .domain }}" title="Email" aria-label="Email">
+        {{ partial "svg.html" . }}
+    </a>
+    {{- else }}
+    <a href="{{ trim .url " " | safeURL }}" target="_blank" rel="noopener noreferrer me"
+        title="{{ (.title | default .name) | title }}" aria-label="{{ (.title | default .name) | title }}">
+        {{ partial "svg.html" . }}
+    </a>
+    {{- end }}
+    {{- end }}
+</div>

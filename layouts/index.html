@@ -4,7 +4,7 @@
 {{- $p := site.Params.profile }}
 
 <section class="op-hero">
-  <img class="op-photo" src="{{ $p.image | relURL }}" alt="{{ $p.name }}" width="150" height="150">
+  <img class="op-photo" src="{{ $p.image | relURL }}" alt="Photo of {{ $p.name }}" width="150" height="150" fetchpriority="high">
   <div class="op-hero-text">
     <h1>{{ $p.name }}</h1>
     <p class="op-title">{{ $p.title }}</p>
@@ -41,7 +41,7 @@
   <h2>Work Experience</h2>
   {{- range $d.experience }}
   <div class="op-row">
-    {{- with .logo }}<img class="op-logo" src="{{ . | relURL }}" alt="" loading="lazy">{{ end }}
+    {{- if .logo }}<img class="op-logo" src="{{ .logo | relURL }}" alt="{{ .org }} logo" loading="lazy">{{ end }}
     <div class="op-row-main">
       <div><strong>{{ .role }}</strong>, <a href="{{ .url }}">{{ .org }}</a></div>
       <div class="op-place">{{ .place }}</div>
@@ -55,7 +55,7 @@
   <h2>Education</h2>
   {{- range $d.education }}
   <div class="op-row">
-    {{- with .logo }}<img class="op-logo" src="{{ . | relURL }}" alt="" loading="lazy">{{ end }}
+    {{- if .logo }}<img class="op-logo" src="{{ .logo | relURL }}" alt="{{ .org }} logo" loading="lazy">{{ end }}
     <div class="op-row-main">
       <div><strong>{{ .degree }}</strong>, <a href="{{ .url }}">{{ .org }}</a></div>
       <div class="op-place">{{ .place }}</div>
@@ -68,9 +68,18 @@
 <section id="patents" class="op-section">
   <h2>Patents</h2>
   {{- range $d.patents }}
-  <div class="op-pub-title">{{ .title }}</div>
-  <div class="op-small">{{ replace .authors "Ahmed Abdelreheem" "<strong>Ahmed Abdelreheem</strong>" | safeHTML }}</div>
-  <div class="op-small"><em>{{ .venue }}</em> · <a href="{{ .url }}">Google Patents</a></div>
+  <article class="op-pub op-patent">
+    {{- with .image }}<div class="op-thumb"><img src="{{ . | relURL }}" alt="Figure from the PlaceIt3D work described in this patent application" loading="lazy"></div>{{ end }}
+    <div class="op-pub-text">
+      <div class="op-pub-title">{{ .title }}</div>
+      <div class="op-small">{{ replace .authors "Ahmed Abdelreheem" "<strong>Ahmed Abdelreheem</strong>" | safeHTML }}</div>
+      <div class="op-venue-row">
+        <span class="op-venue venue-patent"><svg viewBox="0 0 24 24" width="12" height="12" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="9" r="6"/><path d="M8.5 13.5 7 22l5-3 5 3-1.5-8.5"/></svg> US Patent Application</span>
+        <span class="op-patent-no">{{ .number }}</span>
+        <a class="op-link" href="{{ .url }}" title="Google Patents"><svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 13a5 5 0 0 0 7.5.5l3-3a5 5 0 0 0-7-7l-1.7 1.7"/><path d="M14 11a5 5 0 0 0-7.5-.5l-3 3a5 5 0 0 0 7 7l1.7-1.7"/></svg><span>Google Patents</span></a>
+      </div>
+    </div>
+  </article>
   {{- end }}
 </section>
 
@@ -80,9 +89,9 @@
   <article class="op-pub">
     <div class="op-thumb">
       {{- if .video }}
-      <video muted autoplay loop playsinline preload="metadata" {{ with .poster }}poster="{{ . | relURL }}"{{ end }}><source src="{{ .video | relURL }}" type="video/mp4"></video>
+      <video muted autoplay loop playsinline preload="metadata" aria-label="Teaser for {{ .title }}" {{ with .poster }}poster="{{ . | relURL }}"{{ end }}><source src="{{ .video | relURL }}" type="video/mp4"></video>
       {{- else }}
-      <img src="{{ .image | relURL }}" alt="" loading="lazy">
+      <img src="{{ .image | relURL }}" alt="Teaser figure for {{ .title }}" loading="lazy">
       {{- end }}
     </div>
     <div class="op-pub-text">
@@ -100,7 +109,13 @@
           {{- else }}<svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 13a5 5 0 0 0 7.5.5l3-3a5 5 0 0 0-7-7l-1.7 1.7"/><path d="M14 11a5 5 0 0 0-7.5-.5l-3 3a5 5 0 0 0 7 7l1.7-1.7"/></svg>{{ end }}
           <span>{{ .name | title }}</span></a>
         {{- end }}
+        {{- with .bibtex }}
+        <button type="button" class="op-link op-bib-btn" aria-expanded="false" title="Show BibTeX"><svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 8l-4 4 4 4M17 8l4 4-4 4M14 4l-4 16"/></svg><span>BibTeX</span></button>
+        {{- end }}
       </div>
+      {{- with .bibtex }}
+      <div class="op-bib" hidden><pre>{{ strings.TrimSpace . }}</pre><button type="button" class="op-copy">Copy</button></div>
+      {{- end }}
     </div>
   </article>
   {{- end }}

@@ -1,0 +1,18 @@
+{{- /* Preload the main font and describe the person for search engines */ -}}
+<link rel="preload" href="{{ "fonts/inter-latin-normal.woff2" | relURL }}" as="font" type="font/woff2" crossorigin>
+{{- if .IsHome }}
+{{- $p := site.Params.profile }}
+<script type="application/ld+json">
+{{- dict
+  "@context" "https://schema.org"
+  "@type" "Person"
+  "name" $p.name
+  "url" site.BaseURL
+  "image" ($p.image | absURL)
+  "jobTitle" "Applied Scientist II"
+  "worksFor" (dict "@type" "Organization" "name" "Amazon")
+  "alumniOf" (slice (dict "@type" "CollegeOrUniversity" "name" "King Abdullah University of Science and Technology (KAUST)") (dict "@type" "CollegeOrUniversity" "name" "Cairo University"))
+  "sameAs" (slice "https://scholar.google.com/citations?user=EcKJGvkAAAAJ" "https://github.com/samir55" "https://www.linkedin.com/in/aabdelreheem95/" "https://twitter.com/aabdelreheem95")
+  | jsonify | safeJS -}}
+</script>
+{{- end }}

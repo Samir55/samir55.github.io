@@ -9,7 +9,8 @@ disableKinds: [taxonomy, term, RSS, section]
 params:
   description: "Ahmed Abdelreheem: Applied Scientist at Amazon working on computer vision, 3D vision and language."
   author: Ahmed Abdelreheem
-  defaultTheme: light
+  defaultTheme: auto
+  images: [images/thumbs/share.jpg]
   disableThemeToggle: true
   hideFooter: false
   ShowBreadCrumbs: false
@@ -28,13 +29,15 @@ params:
   profile:
     name: Ahmed Abdelreheem
     title: Applied Scientist II, Amazon
-    image: images/profile.jpeg
+    image: images/thumbs/profile.jpg
 
   socialIcons:
     - name: CV
       url: data/AhmedAbdelreheem_CV.pdf
     - name: Email
-      url: mailto:asamirh.95@gmail.com
+      url: "#email"
+      user: asamirh.95
+      domain: gmail.com
     - name: GoogleScholar
       title: Google Scholar
       url: https://scholar.google.com/citations?hl=en&user=EcKJGvkAAAAJ
