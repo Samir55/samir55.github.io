@@ -1,0 +1,51 @@
+baseURL: "https://samir55.github.io/"
+title: Ahmed Abdelreheem
+theme: PaperMod
+
+enableRobotsTXT: true
+# Single-page site: no section pages, tags, RSS or sitemap pages are generated
+disableKinds: [taxonomy, term, RSS, section]
+
+params:
+  description: "Ahmed Abdelreheem: Applied Scientist at Amazon working on computer vision, 3D vision and language."
+  author: Ahmed Abdelreheem
+  defaultTheme: light
+  disableThemeToggle: true
+  hideFooter: false
+  ShowBreadCrumbs: false
+  disableScrollToTop: true
+  assets:
+    disableScrollBarStyle: true
+    favicon: images/favicon_io2/favicon.ico
+    favicon16x16: images/favicon_io2/favicon-16x16.png
+    favicon32x32: images/favicon_io2/favicon-32x32.png
+    apple_touch_icon: images/favicon_io2/apple-touch-icon.png
+  label:
+    text: Ahmed Abdelreheem
+    icon: images/favicon_io2/favicon-32x32.png
+    iconHeight: 18
+
+  profile:
+    name: Ahmed Abdelreheem
+    title: Applied Scientist II, Amazon
+    image: images/profile.jpeg
+
+  socialIcons:
+    - name: CV
+      url: data/AhmedAbdelreheem_CV.pdf
+    - name: Email
+      url: mailto:asamirh.95@gmail.com
+    - name: GoogleScholar
+      title: Google Scholar
+      url: https://scholar.google.com/citations?hl=en&user=EcKJGvkAAAAJ
+    - name: GitHub
+      url: https://github.com/samir55
+    - name: LinkedIn
+      url: https://www.linkedin.com/in/aabdelreheem95/
+    - name: X
+      url: https://twitter.com/aabdelreheem95
+
+markup:
+  goldmark:
+    renderer:
+      unsafe: true

@@ -1,0 +1,90 @@
+/* Style profile page */
+
+/* Page layout */
+
+.buttons,
+.main .profile {
+    display: flex;
+    justify-content: left;
+}
+.main .profile {
+    align-items: center;
+    max-width: 600px;
+    min-height: calc(100vh - var(--footer-height) - (var(--gap) * 2));
+    font-size: var(--entry-size);
+    line-height: var(--line-height);
+    padding: var(--gap);
+}
+
+.profile .profile_inner {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 10px;
+}
+
+/* Profile name */
+
+.profile .profile_inner h1 {
+    font-size: 2.5rem;
+    margin-top: 8px;
+}
+
+/* Horizontal lines */
+
+.profile-rule {
+    align-self: stretch;
+    height: 1px;
+    margin: 4px 0;
+    background: var(--border);
+    border: 0;
+}
+
+/* Profile picture */
+
+.profile img {
+    border-radius: 50%;
+    border: 1px solid var(--tertiary);
+}
+
+/* Profile buttons */
+
+.buttons {
+    flex-wrap: wrap;
+}
+
+.button {
+    background: var(--entry);
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    margin: 6px 12px 6px 0px;
+    padding: 10px;
+    transition: all 0.15s ease-in-out;
+}
+
+.button-inner {
+    padding: 0 8px;
+}
+
+.button:hover {
+    background: var(--lightcolor);
+    border: 1px solid var(--darkcolor);
+}
+
+/* Paper buttons */
+
+.page-buttons {
+    font-size: var(--meta-size);
+}
+
+.page-buttons .button {
+    background: var(--code-bg);
+}
+
+.page-buttons .button:hover {
+    background: var(--lightcolor);
+}
+
+.post-content .page-buttons a {
+    text-decoration: none;
+}

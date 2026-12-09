@@ -1,0 +1,116 @@
+{{- /* One-page home: every section is rendered here from data/home.yaml */ -}}
+{{- define "main" }}
+{{- $d := hugo.Data.home }}
+{{- $p := site.Params.profile }}
+
+<section class="op-hero">
+  <img class="op-photo" src="{{ $p.image | relURL }}" alt="{{ $p.name }}" width="150" height="150">
+  <div class="op-hero-text">
+    <h1>{{ $p.name }}</h1>
+    <p class="op-title">{{ $p.title }}</p>
+    {{- partial "social_icons.html" (dict "align" "left") }}
+  </div>
+</section>
+
+<nav class="op-nav">
+  <a href="#news">News</a><a href="#experience">Experience</a><a href="#education">Education</a><a href="#publications">Publications</a><a href="#patents">Patents</a><a href="#service">Service</a>
+</nav>
+
+<section class="op-bio"><p>{{ $d.bio | safeHTML }}</p></section>
+
+<section id="news" class="op-section">
+  <h2>News</h2>
+  <ul class="op-news">
+    {{- range first $d.news_visible $d.news }}
+    <li><span class="op-date">{{ .date }}</span><span>{{ .text | safeHTML }}</span></li>
+    {{- end }}
+  </ul>
+  {{- if gt (len $d.news) $d.news_visible }}
+  <details class="op-more">
+    <summary>More</summary>
+    <ul class="op-news">
+      {{- range after $d.news_visible $d.news }}
+      <li><span class="op-date">{{ .date }}</span><span>{{ .text | safeHTML }}</span></li>
+      {{- end }}
+    </ul>
+  </details>
+  {{- end }}
+</section>
+
+<section id="experience" class="op-section">
+  <h2>Experience</h2>
+  {{- range $d.experience }}
+  <div class="op-row">
+    {{- with .logo }}<img class="op-logo" src="{{ . | relURL }}" alt="" loading="lazy">{{ end }}
+    <div class="op-row-main">
+      <div><strong>{{ .role }}</strong>, <a href="{{ .url }}">{{ .org }}</a></div>
+      <div class="op-place">{{ .place }}</div>
+    </div>
+    <div class="op-dates">{{ .dates }}</div>
+  </div>
+  {{- end }}
+</section>
+
+<section id="education" class="op-section">
+  <h2>Education</h2>
+  {{- range $d.education }}
+  <div class="op-row">
+    {{- with .logo }}<img class="op-logo" src="{{ . | relURL }}" alt="" loading="lazy">{{ end }}
+    <div class="op-row-main">
+      <div><strong>{{ .degree }}</strong>, <a href="{{ .url }}">{{ .org }}</a></div>
+      <div class="op-place">{{ .place }}</div>
+    </div>
+    <div class="op-dates">{{ .dates }}</div>
+  </div>
+  {{- end }}
+</section>
+
+<section id="publications" class="op-section">
+  <h2>Publications</h2>
+  {{- range $d.publications }}
+  <article class="op-pub">
+    <div class="op-thumb">
+      {{- if .video }}
+      <video muted autoplay loop playsinline preload="metadata" {{ with .poster }}poster="{{ . | relURL }}"{{ end }}><source src="{{ .video | relURL }}" type="video/mp4"></video>
+      {{- else }}
+      <img src="{{ .image | relURL }}" alt="" loading="lazy">
+      {{- end }}
+    </div>
+    <div class="op-pub-text">
+      <div class="op-pub-title">{{ .title }}</div>
+      <div class="op-small">{{ replace .authors "Ahmed Abdelreheem" "<strong>Ahmed Abdelreheem</strong>" | safeHTML }}</div>
+      {{- $oral := in .venue "(Oral)" }}
+      {{- $vname := strings.TrimSpace (replace .venue "(Oral)" "") }}
+      {{- $vkey := lower (index (split $vname " ") 0) }}
+      <div class="op-venue-row">
+        <span class="op-venue venue-{{ $vkey }}">{{ $vname }}</span>
+        {{- if $oral }}<strong class="op-oral">(Oral Presentation)</strong>{{ end }}
+        {{- range .links }}
+        <a class="op-link" href="{{ .url }}" title="{{ .name | title }}">
+          {{- if eq .name "paper" }}<svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6M8 13h8M8 17h5"/></svg>
+          {{- else }}<svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 13a5 5 0 0 0 7.5.5l3-3a5 5 0 0 0-7-7l-1.7 1.7"/><path d="M14 11a5 5 0 0 0-7.5-.5l-3 3a5 5 0 0 0 7 7l1.7-1.7"/></svg>{{ end }}
+          <span>{{ .name | title }}</span></a>
+        {{- end }}
+      </div>
+    </div>
+  </article>
+  {{- end }}
+</section>
+
+<section id="patents" class="op-section">
+  <h2>Patents</h2>
+  {{- range $d.patents }}
+  <div class="op-pub-title">{{ .title }}</div>
+  <div class="op-small">{{ replace .authors "Ahmed Abdelreheem" "<strong>Ahmed Abdelreheem</strong>" | safeHTML }}</div>
+  <div class="op-small"><em>{{ .venue }}</em> · <a href="{{ .url }}">Google Patents</a></div>
+  {{- end }}
+</section>
+
+<section id="service" class="op-section">
+  <h2>Service &amp; teaching</h2>
+  <ul class="op-list">
+    {{- range $d.service }}<li>{{ . | safeHTML }}</li>{{ end }}
+    {{- range $d.teaching }}<li>{{ . }}</li>{{ end }}
+  </ul>
+</section>
+{{- end }}

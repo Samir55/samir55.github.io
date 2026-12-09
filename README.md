@@ -1,1 +1,10 @@
-This is the source code to Jon Barron's public academic website: https://jonbarron.info/. You are welcome to clone this code for your own personal use, just please attribute the source to the original website or to this repo. If you do clone this website, feel free to add an attribution link to your own downstream website in index.html if you want.
+# samir55.github.io
+
+Personal website of Ahmed Abdelreheem, built with [Hugo](https://gohugo.io).
+
+- Content: `data/home.yaml`
+- Layout: `layouts/index.html`, styles: `assets/css/extended/onepage.css`
+- Static files (images, CV, project pages): `static/`
+- Local preview: `hugo server`
+
+Based on the [hugo-website](https://github.com/pmichaillat/hugo-website) template and the [PaperMod](https://github.com/adityatelange/hugo-PaperMod) theme.

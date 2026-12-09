@@ -1,0 +1,110 @@
+/* Style generic page */
+
+.main {
+    position: relative;
+    min-height: calc(100vh - var(--header-height) - var(--footer-height));
+    max-width: calc(var(--main-width) + var(--gap) * 2);
+    margin: auto;
+    padding: var(--gap);
+}
+
+.page-header h1 {
+    font-size: 1.5rem;
+    line-height: var(--title-height);
+}
+
+.pagination {
+    display: flex;
+}
+
+.pagination a {
+    color: var(--theme);
+    font-size: 13px;
+    line-height: 36px;
+    background: var(--primary);
+    border-radius: calc(36px / 2);
+    padding: 0 16px;
+}
+
+.pagination .next {
+    margin-inline-start: auto;
+}
+
+/* Social icons */
+
+.social-icons a {
+    display: inline-flex;
+    padding: 10px 14px 10px 0px;
+}
+
+.social-icons a svg {
+    height: 30px;
+    width: 30px;
+}
+
+.social-icons a:hover {
+    color: var(--darkcolor);
+}
+
+/* Code block */
+
+code {
+    direction: ltr;
+}
+
+code {
+    text-size-adjust: 100%;
+    -ms-text-size-adjust: 100%;
+    -moz-text-size-adjust: 100%;
+    -webkit-text-size-adjust: 100%;
+}
+
+div.highlight,
+pre {
+    position: relative;
+}
+
+/* Button to copy code */
+
+.copy-code {
+    position: absolute;
+    top: 0.5em;
+    right: 0.5em;
+    background: none;
+    border: none;
+    padding: 0.25em;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    opacity: 0;
+    color: var(--secondary);
+    transition: opacity 0.15s ease-in-out;
+}
+
+/* When users activate the code block, show the icon */
+
+.highlight:hover .copy-code,
+pre:hover .copy-code {
+    opacity: 1;
+}
+
+/* When users hover the icon itself, switch color */
+
+.copy-code:hover {
+    color: var(--darkcolor);
+}
+
+.dark .copy-code:hover {
+    color: var(--primary);
+}
+
+.copy-code.copied {
+    color: var(--secondary);
+}
+
+.copy-code svg {
+    display: block;
+    width: 1em;
+    height: 1em;
+}

@@ -1,0 +1,63 @@
+/* Style archive */
+
+.archive-posts {
+    display: flex;
+    flex-direction: column;
+    gap: 8.8px;
+    width: 100%;
+}
+
+/* Year */
+
+.archive-year {
+    display: flex;
+    flex-direction: column;
+    gap: 8.8px;
+    margin-top: 22px;
+}
+
+.archive-year-header {
+    margin: 0;
+    font-size: 1.26rem;
+    font-weight: bold;
+}
+
+.archive-year:not(:last-of-type) {
+    border-bottom: 1px solid var(--tertiary);
+    padding-bottom: 11px;
+}
+
+/* Month */
+
+.archive-month {
+    display: flex;
+    align-items: flex-start;
+    padding: 0;
+}
+
+.archive-month-header {
+    margin: 0;
+    width: 150px;
+    font-weight: var(--semibold);
+    font-size: var(--entry-size);
+}
+
+/* Entry */
+
+.archive-entry {
+    position: relative;
+    padding: 0;
+    margin: 0;
+}
+
+.archive-entry-title {
+    margin: 0;
+    font-weight: normal;
+    font-size: var(--entry-size);
+}
+
+.archive-count,
+.archive-meta {
+    color: var(--secondary);
+    font-size: 14px;
+}
