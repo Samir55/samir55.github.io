@@ -1,1 +1,8 @@
-This is the source code to Jon Barron's public academic website: https://jonbarron.info/. You are welcome to clone this code for your own personal use, just please attribute the source to the original website or to this repo. If you do clone this website, feel free to add an attribution link to your own downstream website in index.html if you want.
+# samir55.github.io
+
+Personal website of Ahmed Abdelreheem.
+
+This branch holds the generated site that GitHub Pages serves. The Hugo source
+(content in `data/home.yaml`, layout and styles) is on the
+[`hugo-site`](https://github.com/Samir55/samir55.github.io/tree/hugo-site) branch:
+edit it there, run `hugo --minify`, and copy the output here.
