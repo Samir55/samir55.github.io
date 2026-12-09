@@ -2,7 +2,7 @@
 
 bio: >-
   I am an Applied Scientist at <a href="https://www.amazon.science/">Amazon</a> in Toronto, where I design and
-  develop computer vision and multimodal AI features for Ring devices.
+  develop computer vision and multimodal AI features.
   I received my Ph.D. in Computer Science from <a href="https://www.kaust.edu.sa">KAUST</a>.
   My research lies at the intersection of 3D vision, natural language, and computer graphics. I build models that
   reason about objects and scenes in 3D and in video, with a focus on spatial reasoning, object-centric
@@ -52,7 +52,6 @@ experience:
     logo: images/amazon.svg
     place: Toronto, Canada
     dates: Feb 2026 – Present
-    text: Computer vision and multimodal AI features for Ring devices.
   - role: Graduate Research Assistant
     org: KAUST
     url: https://www.kaust.edu.sa
